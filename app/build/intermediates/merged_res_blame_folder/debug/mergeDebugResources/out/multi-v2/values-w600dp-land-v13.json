@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "edu.kmu.campustaxi.app-mergeDebugResources-49:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "/Users/macbookm2pro/.gradle/caches/9.6.0/transforms/65f9ceea81221b910d09075b353e1cf1/transformed/material-1.12.0/res/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}
